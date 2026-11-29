@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-11-29T07:44:00.849730+00:00",
+  "generated_utc": "2026-11-29T20:43:10.085707+00:00",
   "sources": {
     "Onyxia Live": {
       "status": "ok",
-      "accepted": 626,
-      "bytes": 1116532
+      "accepted": 628,
+      "bytes": 1117569
     },
     "Onyxia Fast": {
       "status": "ok",
       "accepted": 53,
-      "bytes": 409563
+      "bytes": 410347
     },
     "Onyx Dric4rTV": {
       "status": "ok",
@@ -27,23 +27,23 @@
       "reason": "Expecting value: line 1 column 2 (char 1)"
     }
   },
-  "total_entries": 779,
+  "total_entries": 781,
   "groups": {
     "Documentaire": 2,
-    "France": 253,
+    "France": 254,
     "France Enfants": 2,
     "France Info": 2,
     "France Sport": 35,
     "Maroc": 5,
     "Sport International": 63,
-    "TV International": 417
+    "TV International": 418
   },
   "rejected": {
-    "unsafe_or_unplayable_url": 2092,
+    "unsafe_or_unplayable_url": 2088,
     "drm_or_headers": 215,
-    "category": 906,
-    "duplicate": 656,
-    "event_or_replay": 71
+    "category": 905,
+    "duplicate": 663,
+    "event_or_replay": 72
   },
   "result": "updated",
   "excluded": [

@@ -159,8 +159,6 @@ https://amg00711-zylo-france-zylo-emotional-rakuten-frukp.amagi.tv/hls/amagi_hls
 https://fastmedia-enquetesdechoc-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-fastmedia-enquetesdechoc-rakuten/CDN/playlist.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="Euronews Hungarian [kilirushi]" tvg-logo="" group-title="France",Euronews Hungarian [kilirushi] [Onyxia Live]
 https://budapest-cache-1.antik.sk/live/test_euronews_hu_1200_atk/playlist.m3u8
-#EXTINF:-1 provider="vstroextras" tvg-name="Euronews Russian [kilirushi]" tvg-logo="" group-title="France",Euronews Russian [kilirushi] [Onyxia Live]
-https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="Europe 1 TV (1080p) [iptv-org-fr]" tvg-logo="" group-title="France",Europe 1 TV (1080p) [iptv-org-fr] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="FashionTV (720p) [iptv-org-fra]" tvg-logo="" group-title="France",FashionTV (720p) [iptv-org-fra] [Onyxia Live]
@@ -220,11 +218,11 @@ https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france3.
 #EXTINF:-1 provider="vstroextras" tvg-name="FRANCE 3 [schumijo]" tvg-logo="" group-title="France",FRANCE 3 [schumijo] [Onyxia Live]
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france3.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="France 3 Cote d'Azur (1080p) [iptv-org-fr]" tvg-logo="" group-title="France",France 3 Cote d'Azur (1080p) [iptv-org-fr] [Onyxia Live]
-http://89.187.185.76:8080/France3/index.m3u8
-#EXTINF:-1 provider="vstroextras" tvg-name="France 3 Cote d'Azur (1080p) [iptv-org-fr]" tvg-logo="" group-title="France",France 3 Cote d'Azur (1080p) [iptv-org-fr] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-3-cote-d-azur.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="France 3 Cote d'Azur [iptv-org-fr]" tvg-logo="" group-title="France",France 3 Cote d'Azur [iptv-org-fr] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-3-cote-d-azur.m3u8
+#EXTINF:-1 provider="vstroextras" tvg-name="France 3 Cote d'Azur [kilirushi]" tvg-logo="" group-title="France",France 3 Cote d'Azur [kilirushi] [Onyxia Live]
+http://89.187.185.76:8080/France3/index.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="France 3 Lorraine (1080p) [iptv-org-fr]" tvg-logo="" group-title="France",France 3 Lorraine (1080p) [iptv-org-fr] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-3-lorraine.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="France 4" tvg-logo="https://i.postimg.cc/VsZNWQNg/france4.png" group-title="France",France 4 [Onyx ReneVeo]
@@ -459,6 +457,8 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/0VXOameY1Hr5/i
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DVtzBFcSS7U9/mAzsGHIWTKtWu930.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="TMC HD (1080p) [Geo-blocked] [iptv-org-fr]" tvg-logo="" group-title="France",TMC HD (1080p) [Geo-blocked] [iptv-org-fr] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/LcJCpc01pm6Q/M1VmMhDyVRJW5O.m3u8
+#EXTINF:-1 provider="vstroextras" tvg-name="TMC HD (1080p) [Geo-blocked] [iptv-org-fr]" tvg-logo="" group-title="France",TMC HD (1080p) [Geo-blocked] [iptv-org-fr] [Onyxia Live]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/UVMobQ5V0II/EKo4fEFBA6SLG2A.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="TMC HD (1080p) [Geo-blocked] [kilirushi]" tvg-logo="" group-title="France",TMC HD (1080p) [Geo-blocked] [kilirushi] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/0VXOameY1Hr5/i06F85kKWySNiw6Z.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="TMC HD [iptv-org-fr]" tvg-logo="" group-title="France",TMC HD [iptv-org-fr] [Onyxia Live]
@@ -521,6 +521,8 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/f
 https://cluone.dad/live/99F7CFCD396779DC13E1FEF9BA9F9AE8/2.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="BeIN Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d7/Bein_sport_ana_logo.png" group-title="France Sport",BeIN Sports 1 [Onyx ReneVeo]
 https://vps.reneveo.store/hls/chaine2/index.m3u8
+#EXTINF:-1 provider="vstroextras" tvg-name="beIN Sports 1 France (720p)" tvg-logo="" group-title="France Sport",beIN Sports 1 France (720p) [Onyxia Live]
+http://92.118.39.47:8081/bein1fr/index.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="BeIN Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_bein_sports_2.png" group-title="France Sport",BeIN Sports 2 [Onyx ReneVeo]
 https://live.reneveo.store/live/3589.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="BeIN Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_bein_sports_2.png" group-title="France Sport",BeIN Sports 2 [Onyx ReneVeo]
@@ -1039,6 +1041,8 @@ https://jmp2.uk/plu-65ccd26060eb870008db95fc.m3u8
 https://foxkidstv.be:3369/stream/play.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="JOS TV HD" tvg-logo="" group-title="TV International",JOS TV HD [Onyxia Live]
 https://stream.berosat.live:19360/jos-tv-stream/jos-tv-stream.m3u8
+#EXTINF:-1 provider="vstroextras" tvg-name="Kaback TV (1080p)" tvg-logo="" group-title="TV International",Kaback TV (1080p) [Onyxia Live]
+https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="Kajou TV (720p) [Not 24/7]" tvg-logo="" group-title="TV International",Kajou TV (720p) [Not 24/7] [Onyxia Live]
 https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="Kalac TV (1080p)" tvg-logo="" group-title="TV International",Kalac TV (1080p) [Onyxia Live]

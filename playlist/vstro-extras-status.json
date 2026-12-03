@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-02T03:08:22.205503+00:00",
+  "generated_utc": "2026-12-03T07:53:13.093491+00:00",
   "sources": {
     "Onyxia Live": {
       "status": "ok",
-      "accepted": 630,
-      "bytes": 1130362
+      "accepted": 633,
+      "bytes": 1132476
     },
     "Onyxia Fast": {
       "status": "ok",
       "accepted": 40,
-      "bytes": 406989
+      "bytes": 404696
     },
     "Onyx Dric4rTV": {
       "status": "ok",
@@ -26,19 +26,19 @@
       "reason": "Expecting value: line 1 column 2 (char 1)"
     }
   },
-  "total_entries": 704,
+  "total_entries": 707,
   "groups": {
-    "France": 221,
+    "France": 222,
     "France Sport": 6,
     "Maroc": 5,
     "Sport International": 63,
-    "TV International": 409
+    "TV International": 411
   },
   "rejected": {
-    "unsafe_or_unplayable_url": 2111,
+    "unsafe_or_unplayable_url": 2116,
     "drm_or_headers": 215,
-    "category": 935,
-    "duplicate": 667,
+    "category": 929,
+    "duplicate": 669,
     "event_or_replay": 72
   },
   "result": "updated",

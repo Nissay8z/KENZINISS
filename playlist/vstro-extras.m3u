@@ -161,6 +161,8 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/franc
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-24.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="France 24 (1080p) [iptv-org-fr]" tvg-logo="" group-title="France",France 24 (1080p) [iptv-org-fr] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-24.m3u8
+#EXTINF:-1 provider="vstroextras" tvg-name="France 24 (1080p) [iptv-org-fra]" tvg-logo="" group-title="France",France 24 (1080p) [iptv-org-fra] [Onyxia Live]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-24.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="France 24 (1080p) [kilirushi]" tvg-logo="" group-title="France",France 24 (1080p) [kilirushi] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-24.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="France 24 English (720p) [kilirushi]" tvg-logo="" group-title="France",France 24 English (720p) [kilirushi] [Onyxia Live]
@@ -390,7 +392,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DVtzBFcSS7U9/m
 #EXTINF:-1 provider="vstroextras" tvg-name="TMC HD (1080p) [Geo-blocked] [iptv-org-fr]" tvg-logo="" group-title="France",TMC HD (1080p) [Geo-blocked] [iptv-org-fr] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/LcJCpc01pm6Q/M1VmMhDyVRJW5O.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="TMC HD (1080p) [Geo-blocked] [iptv-org-fr]" tvg-logo="" group-title="France",TMC HD (1080p) [Geo-blocked] [iptv-org-fr] [Onyxia Live]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/NZdF3bka5wD/AGGJ6ce1ngNst8sR.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/zASlIzhTUVCE/hzQnlXa5qKanJXI.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="TMC HD (1080p) [Geo-blocked] [kilirushi]" tvg-logo="" group-title="France",TMC HD (1080p) [Geo-blocked] [kilirushi] [Onyxia Live]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/0VXOameY1Hr5/i06F85kKWySNiw6Z.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="TMC HD [iptv-org-fr]" tvg-logo="" group-title="France",TMC HD [iptv-org-fr] [Onyxia Live]
@@ -731,6 +733,8 @@ https://onefmmd.vedge.infomaniak.com/livecast/ik:onefmmd/manifest.m3u8
 https://lfmmd.vedge.infomaniak.com/livecast/ik:lfmmd/manifest.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="carac4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/switzerland/carac4-ch.png" group-title="TV International",carac4 [Onyxia Live]
 https://lfmmd.vedge.infomaniak.com/livecast/ik:compack_media_1/manifest.m3u8
+#EXTINF:-1 provider="vstroextras" tvg-name="Cavi TV (1080p)" tvg-logo="" group-title="TV International",Cavi TV (1080p) [Onyxia Live]
+https://broadlio.com/hls/tv/cavi-tv.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="CCPV TV (1080p)" tvg-logo="" group-title="TV International",CCPV TV (1080p) [Onyxia Live]
 https://tnt-television.com/CCPV-TV/index.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="CGTN Français (1080p)" tvg-logo="" group-title="TV International",CGTN Français (1080p) [Onyxia Fast]
@@ -847,6 +851,8 @@ https://toonixhls.wns.live/hls/stream.m3u8
 https://edge11.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="GLORY Kickboxing" tvg-logo="http://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::channels/0-2048/1360-LG-Logo-PNG-100x100_v4.png" group-title="TV International",GLORY Kickboxing [Onyxia Live]
 https://3afbdc65.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZnJfR2xvcnlLaWNrYm94aW5nX0hMUw/playlist.m3u8
+#EXTINF:-1 provider="vstroextras" tvg-name="GMD TV (1080p)" tvg-logo="" group-title="TV International",GMD TV (1080p) [Onyxia Live]
+https://srv1964792.hstgr.cloud/tv/index.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="GMS TV" tvg-logo="" group-title="TV International",GMS TV [Onyxia Live]
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
 #EXTINF:-1 provider="vstroextras" tvg-name="Gong (1080p)" tvg-logo="https://i.imgur.com/lA9UFMG.png" group-title="TV International",Gong (1080p) [Onyxia Live]

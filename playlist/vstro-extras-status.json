@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-04T21:01:12.564599+00:00",
+  "generated_utc": "2026-12-05T08:05:39.356387+00:00",
   "sources": {
     "Onyxia Live": {
       "status": "ok",
       "accepted": 633,
-      "bytes": 1131919
+      "bytes": 1134238
     },
     "Onyxia Fast": {
       "status": "ok",
@@ -35,10 +35,10 @@
     "TV International": 411
   },
   "rejected": {
-    "unsafe_or_unplayable_url": 2108,
+    "unsafe_or_unplayable_url": 2118,
     "drm_or_headers": 215,
-    "category": 928,
-    "duplicate": 675,
+    "category": 929,
+    "duplicate": 676,
     "event_or_replay": 72
   },
   "result": "updated",
